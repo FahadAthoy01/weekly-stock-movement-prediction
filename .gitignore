@@ -1,0 +1,10 @@
+# The data stays private
+*.csv
+*.csv.gz
+*.zip
+
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+catboost_info/

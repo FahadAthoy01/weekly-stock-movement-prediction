@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+joblib
+scikit-learn==1.6.1
+xgboost==3.3.0
+lightgbm
+catboost
+jupyter
